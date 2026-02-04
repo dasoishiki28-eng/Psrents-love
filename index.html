@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Mom & Dad 💖</title>
+<style>
+body {
+  margin: 0;
+  font-family: "Comic Sans MS", cursive;
+  background: linear-gradient(to bottom, #ffe6f0, #fff);
+  text-align: center;
+  overflow: hidden;
+}
+
+.page {
+  display: none;
+  padding: 60px 20px;
+}
+
+.page.active {
+  display: block;
+}
+
+button {
+  background: #ff69b4;
+  border: none;
+  padding: 15px 25px;
+  font-size: 18px;
+  border-radius: 25px;
+  color: white;
+  cursor: pointer;
+  margin-top: 25px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff1493;
+  transform: scale(1.05);
+}
+
+h1 {
+  color: #ff4f9a;
+}
+
+p {
+  font-size: 18px;
+  color: #444;
+  max-width: 700px;
+  margin: auto;
+}
+
+.floating {
+  position: absolute;
+  font-size: 25px;
+  animation: float 6s infinite ease-in-out;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-25px); }
+  100% { transform: translateY(0px); }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Cute floating animals -->
+<div class="floating" style="top:10%; left:10%;">🐻</div>
+<div class="floating" style="top:70%; left:80%;">🐱</div>
+<div class="floating" style="top:40%; left:5%;">🐰</div>
+<div class="floating" style="top:30%; left:85%;">🦊</div>
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+  <h1>Are you here, Mom or Dad? 💕</h1>
+  <button onclick="goToPage(2)">Mom 💖</button>
+  <button onclick="goToPage(2)">Dad 💙</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+  <h1>I am very happy for your presence in my life 💞</h1>
+  <p>
+    Every day becomes the best with your presence.  
+    Whatever happens, no matter what, you would always stay.  
+    I know you love me a lot.  
+    I will try my best in everything.  
+  </p>
+  <button onclick="goToPage(3)">Next ➜</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="page3">
+  <h1>Thank you so much 💖</h1>
+  <p>
+    I hope you’ll stay in my journey of life.  
+    I will give you the best life — I promise I will try.  
+    Just don’t lose hope in me.  
+    Love from your daughter 💕  
+  </p>
+</div>
+
+<script>
+function goToPage(num) {
+  document.querySelectorAll(".page").forEach(p => p.classList.remove("active"));
+  document.getElementById("page" + num).classList.add("active");
+}
+</script>
+
+</body>
+</html>
